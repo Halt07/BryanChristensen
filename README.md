@@ -22,7 +22,7 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
   `crop: 20%` to choose the part that stays. Characters use the top unless you say otherwise; books use the center.
   Lists of books always show the whole cover; 6 x 9 covers (such as 1200 x 1800 pixels) line up best.
 - **Posts** (`posts/`): `date` is `YYYY-MM-DD`; the newest shows first, and the home page shows the latest three.
-- **Reviews**: `reviews.json`. Leave out `image` to show the reviewer's initial instead.
+- **Reviews**: `reviews.json`. The carousel is `src/components/Reviews.tsx`, with its styling in `Reviews.css` beside it. Leave out `image` to show the reviewer's initial instead.
 - **Home, About and list introductions, and the featured quote**: `text.json`.
 - **Email, social links and the menu**: `src/site.ts`.
 - **Colors and fonts**: the top of `src/styles.css`.

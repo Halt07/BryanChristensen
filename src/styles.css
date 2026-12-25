@@ -78,21 +78,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .world dt { font-size: 38px; }
 .world dd { margin: 0; display: flex; flex-direction: column; align-items: flex-start; }
 
-.reviews { text-align: center; padding-top: 88px; }
-.reviews h2 { font-size: 26px; color: var(--gold); }
-.review-row { display: grid; grid-template-columns: 48px minmax(0, 720px) 48px; justify-content: center; align-items: start; gap: 16px; margin-top: 40px; }
-.arrow { width: 48px; height: 48px; margin-top: 48px; border-radius: 50%; background: #fff; color: var(--gold); }
-.reviews figure { margin: 0; }
-.reviews blockquote { position: relative; margin: 0 0 28px; padding: 24px; border-radius: 10px; background: #fffefa; text-align: left; font-family: Georgia, serif; }
-.reviews blockquote::after { content: ''; position: absolute; top: 100%; left: 50%; border: 14px solid transparent; border-top-color: #fffefa; translate: -50% 0; }
-.reviews blockquote p { margin: 0; }
-.read-more { color: var(--gold); padding: 8px 0; text-decoration: underline; }
-.review-meta { display: flex; justify-content: space-between; font-size: 14px; }
-.stars { position: relative; font-size: 20px; line-height: 1; color: #d8d0c4; }
-.stars span { position: absolute; inset: 0 auto 0 0; overflow: hidden; white-space: nowrap; color: #e0a800; }
-.reviews figcaption { font: bold 16px Georgia, serif; color: #5c4a2a; }
-.reviews figcaption img, .avatar { width: 80px; height: 80px; margin: 0 auto 12px; border-radius: 50%; object-fit: cover; }
-.avatar { display: grid; place-items: center; background: var(--gold); color: var(--header); font-size: 36px; }
 
 .list-page { padding-block: 96px; text-align: center; }
 .list-page h1 { font-size: 58px; }
@@ -186,9 +171,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .featured-quote { margin-left: 18px; }
   .world dl div { grid-template-columns: 1fr; gap: 8px; }
   .world dt { font-size: 28px; }
-  .review-row { grid-template-columns: 1fr 1fr; }
-  .review-row figure { grid-column: 1 / -1; grid-row: 1; }
-  .arrow { margin: 0 auto; }
   .split > .cover { position: static; order: -1; height: auto; min-height: 0; }
   .split-text { padding: 40px 24px; }
   .post-row img { min-height: 0; max-height: 240px; }
