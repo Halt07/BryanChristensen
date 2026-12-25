@@ -1,0 +1,14 @@
+---
+title: Echoes of the Sundering
+order: 3
+series: The Stormfire Divide
+newRelease: yes
+type: Book
+released: October 3, 2026
+formats: Hardcover and eBook
+upcoming: Paperback
+---
+
+Released on October 3, 2026, this is the fourth book in The Stormfire Divide series.
+
+More details coming soon.
