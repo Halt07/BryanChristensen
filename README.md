@@ -26,6 +26,7 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
 - **Home, About and list introductions, and the featured quote**: `text.json`.
 - **Email, social links and the menu**: `src/site.ts`.
 - **Colors and fonts**: the top of `src/styles.css`.
+- **Slide-in effect**: `--slide-time` and `--slide-distance` in `src/styles.css`. What slides is listed in `src/useSlideIn.ts`.
 
 ## Title font
 

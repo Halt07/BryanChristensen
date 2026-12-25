@@ -103,7 +103,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* Whole covers, whatever their shape. Each row is as tall as its tallest cover, with the bottoms and titles lined up */
 .cards.covers { row-gap: 0; }
 .covers .card { display: grid; grid-row: span 2; grid-template-rows: subgrid; margin-bottom: 40px; }
-.covers .card .cover { aspect-ratio: auto; height: auto; align-self: end; }
+/* 2 / 3 holds the space until a cover loads and its own shape takes over */
+.covers .card .cover { aspect-ratio: auto 2 / 3; height: auto; align-self: end; }
 .card small { display: block; font: 15px/1.5 var(--body); }
 .card:hover { color: var(--gold); text-decoration: underline; }
 
@@ -162,6 +163,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .footer-name { font: 28px var(--heading); }
 .footer-end { display: flex; flex-direction: column; justify-content: space-between; }
 .social { display: flex; gap: 10px; }
+
+/* Parts of the page slide in as they're scrolled to: see useSlideIn.ts */
+[data-slide] { --slide-time: 0.6s; --slide-distance: 40px; }
+[data-slide='waiting'] { opacity: 0; translate: 0 var(--slide-distance); }
+[data-slide='in'] { transition: opacity var(--slide-time) ease-out, translate var(--slide-time) ease-out; transition-delay: calc(var(--slide-order) * 90ms); }
+@media print { [data-slide] { opacity: 1; translate: none; } }
 
 @media (max-width: 760px) {
   .header-name { font-size: 23px; }
