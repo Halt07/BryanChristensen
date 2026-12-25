@@ -2,7 +2,7 @@ import { Card, CardGrid } from '../components/CardGrid';
 import { Book, books, characters } from '../content';
 import text from '../content/text.json';
 
-const bookCard = (b: Book): Card => ({ to: `/books/${b.slug}`, title: b.title, image: b.image, imageAlt: '', crop: b.crop });
+const bookCard = (b: Book): Card => ({ to: `/books/${b.slug}`, title: b.title, image: b.image, imageAlt: '', crop: b.crop, audience: b.audience });
 
 export const NewReleases = () => (
   <CardGrid

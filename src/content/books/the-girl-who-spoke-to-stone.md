@@ -1,6 +1,6 @@
 ---
 title: The Girl Who Spoke to Stone
-order: 6
+order: 8
 series: The Stormfire Divide
 type: Book
 released: April 3, 2026

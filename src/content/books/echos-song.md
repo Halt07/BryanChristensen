@@ -1,6 +1,6 @@
 ---
 title: Echo’s Song
-order: 2
+order: 3
 series: Prehistoric Pets
 newRelease: yes
 type: Book

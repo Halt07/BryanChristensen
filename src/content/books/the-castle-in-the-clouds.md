@@ -1,6 +1,6 @@
 ---
 title: The Castle in the Clouds
-order: 5
+order: 7
 series: The Stormfire Divide
 type: Book
 released: July 4, 2026

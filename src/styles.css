@@ -104,6 +104,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .cards.covers { row-gap: 0; }
 .covers .card { display: grid; grid-row: span 2; grid-template-rows: subgrid; margin-bottom: 40px; }
 .covers .card .cover { aspect-ratio: auto; height: auto; align-self: end; }
+.card small { display: block; font: 15px/1.5 var(--body); }
 .card:hover { color: var(--gold); text-decoration: underline; }
 
 /* Stands in for a missing cover, in the shape of a 6 x 9 book */

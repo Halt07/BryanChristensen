@@ -26,6 +26,7 @@ export function BookPage() {
         { label: 'Release Date', value: book.released },
         ...(book.formats ? [{ label: 'Available Formats', value: book.formats }] : []),
         ...(book.upcoming ? [{ label: 'Upcoming Formats', value: book.upcoming }] : []),
+        ...(book.languages ? [{ label: 'Available Languages', value: book.languages }] : []),
       ]}
       // Amazon's official badge. Its rules: don't recolor, crop or change it, and only link it to Amazon
       action={book.buy && (

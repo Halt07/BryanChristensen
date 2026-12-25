@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 import { Cover } from './Cover';
 
-export interface Card { to: string; title: string; image?: string; imageAlt: string; crop?: string }
+export interface Card { to: string; title: string; image?: string; imageAlt: string; crop?: string; audience?: string }
 
 /** A titled page of pictures: square, or whole book covers with `covers`. */
 export function CardGrid({ title, intro, cards, covers }: { title: string; intro?: string; cards: Card[]; covers?: boolean }) {
@@ -13,7 +13,7 @@ export function CardGrid({ title, intro, cards, covers }: { title: string; intro
         {cards.map((card) => (
           <Link key={card.to} to={card.to} className="card">
             <Cover image={card.image} alt={card.imageAlt} crop={card.crop} title={card.title} lazy />
-            <span>{card.title}</span>
+            <span>{card.title}{card.audience && <small>{card.audience}</small>}</span>
           </Link>
         ))}
       </div>

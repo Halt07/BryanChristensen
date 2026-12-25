@@ -1,6 +1,6 @@
 ---
 title: Boundless Horizons
-order: 1
+order: 2
 series: The Stormfire Divide
 newRelease: yes
 type: Book

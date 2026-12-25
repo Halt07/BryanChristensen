@@ -1,6 +1,6 @@
 ---
 title: A Halloween to Remember
-order: 10
+order: 12
 type: Picture Book
 released: June 10, 2025
 formats: eBook

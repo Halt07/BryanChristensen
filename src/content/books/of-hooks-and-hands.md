@@ -1,6 +1,6 @@
 ---
 title: Of Hooks and Hands
-order: 4
+order: 6
 newRelease: yes
 type: Book
 released: July 10, 2026

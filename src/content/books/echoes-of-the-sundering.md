@@ -1,6 +1,6 @@
 ---
 title: Echoes of the Sundering
-order: 3
+order: 4
 series: The Stormfire Divide
 newRelease: yes
 type: Book

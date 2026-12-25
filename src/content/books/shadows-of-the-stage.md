@@ -1,6 +1,6 @@
 ---
 title: Shadows of the Stage
-order: 8
+order: 10
 series: The Con-Speare-acy
 type: Book
 released: October 31, 2025

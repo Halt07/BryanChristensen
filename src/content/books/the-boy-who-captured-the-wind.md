@@ -1,6 +1,6 @@
 ---
 title: The Boy Who Captured the Wind
-order: 7
+order: 9
 series: The Stormfire Divide
 type: Book
 released: January 1, 2026
@@ -18,7 +18,7 @@ A sky-fall. A hidden world. A power beginning to wake.
 
 Fen Syrir never meant to fall out of the sky.
 
-One moment her was a young sky-dweller of Cirruss, a city among the clouds, and the next he was plummeting through the clouds into the forbidden world beneath. The Undersky should have killed him. Instead he wakes among its people, a hidden civilization carved into stone and glowing with ancient storm-light.
+One moment he was a young sky-dweller of Cirruss, a city among the clouds, and the next he was plummeting through the clouds into the forbidden world beneath. The Undersky should have killed him. Instead he wakes among its people, a hidden civilization carved into stone and glowing with ancient storm-light.
 
 There he meets Isha, a sharp-minded Undersky girl whose curiosity and intuition runs as deep as the caverns. Together, they discover an ancient power is beginning to wake. Thus begins the sweeping saga of two civilizations on the brink...and the unlikely pair who may be the only ones able to bridge them.
 
