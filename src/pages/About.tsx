@@ -11,11 +11,11 @@ export const About = () => (
       </div>
     </section>
     <section className="wrap about-text">
-      <h2 className="display gold">About Bryan</h2>
+      <h2 className="display plain gold">About Bryan</h2>
       <p>{text.about}</p>
     </section>
     <section className="panel follow">
-      <h2 className="display gold">Follow Bryan</h2>
+      <h2 className="display plain gold">Follow Bryan</h2>
       <div>
         <a href={SITE.goodreads}><img src={asset('/images/site/goodreads.png')} alt="" width="40" height="40" />On Goodreads</a>
         <a href={SITE.amazon}><span className="badge" aria-hidden="true">a</span>On Amazon</a>

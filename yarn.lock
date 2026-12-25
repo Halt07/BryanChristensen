@@ -7,11 +7,6 @@
   resolved "https://registry.yarnpkg.com/@fontsource-variable/wix-madefor-text/-/wix-madefor-text-5.3.1.tgz#5ec1a96016886031e87b311b9a594b401614bc8a"
   integrity sha512-GgXMDw4uKW/W9idjCM0DsQSmC/B1EXlIwiF63LqGuRXz5I/3Y2/ZrwTPiRTNSUx3VjdfELDq6TVnCJ+BzrEAeA==
 
-"@fontsource/elsie-swash-caps@^5.0.0":
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/@fontsource/elsie-swash-caps/-/elsie-swash-caps-5.3.1.tgz#c034b96defcbf64b6a1e0ebbd3d90e0ce848c106"
-  integrity sha512-ajKkfEAngi1MH3bLhCXialIW1fW7G4MaV5idLvGj8nNgdbbao9iOjkEbER+8h9/rncrmCklplNjfIGrncagJaQ==
-
 "@fontsource/fahkwang@^5.0.0":
   version "5.3.1"
   resolved "https://registry.yarnpkg.com/@fontsource/fahkwang/-/fahkwang-5.3.1.tgz#2c827214bb2cdf1b35eef7d0e6acb013d83f8578"

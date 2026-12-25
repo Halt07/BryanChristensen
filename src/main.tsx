@@ -3,7 +3,6 @@ import { createRoot, hydrateRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router';
 import { App } from './App';
 import '@fontsource/fahkwang/400.css';
-import '@fontsource/elsie-swash-caps/400.css';
 import '@fontsource-variable/wix-madefor-text/index.css';
 import './styles.css';
 

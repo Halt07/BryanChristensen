@@ -30,15 +30,9 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
 
 ## Title font
 
-The old site used Great Victorian. Its license needs checking before the file goes in a public repository, so
-Elsie Swash Caps (free) stands in. To switch, put the font at `src/fonts/GreatVictorian-Swashed.woff2`, then in `src/styles.css`
-add this at the top and put `'Great Victorian'` first in `--display`:
-
-    @font-face {
-      font-family: 'Great Victorian';
-      src: url('./fonts/GreatVictorian-Swashed.woff2') format('woff2');
-      font-display: swap;
-    }
+Titles use Great Victorian Swashed, and two headings on the About page use Great Victorian Standard. Both are by Ryoichi
+Tsunekawa of Dharma Type. The license beside them in `src/fonts` allows use on websites, including commercial ones, but not
+selling, redistributing or modifying the font. That includes converting the files, so leave them as they are.
 
 ## Publishing
 
