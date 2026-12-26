@@ -5,14 +5,14 @@ order: 1
 newRelease: yes
 type: Book
 released: Coming soon
-languages: English, French (L’Oeil d’Anubis), Italian (L’Occhio di Anubi)
+languages: English, French (L’Œil d’Anubis), Italian (L’Occhio di Anubi)
 image: /images/books/the-eye-of-anubis.webp
 imageAlt: Cover of The Eye of Anubis
 ---
 
 A standalone book, coming soon.
 
-It will also be available in French as _L’Oeil d’Anubis_ and in Italian as _L’Occhio di Anubi_.
+It will also be available in French as _L’Œil d’Anubis_ and in Italian as _L’Occhio di Anubi_.
 
 _An ancient gemstone. A broken boundary. A power that answers to intent._
 
