@@ -8,7 +8,7 @@ type: Book
 released: April 3, 2026
 formats: Hardcover and eBook
 upcoming: Paperback
-buy: https://www.amazon.com/gp/product/B0GSKBVJJY
+buy: https://www.amazon.com/Girl-Spoke-Stone-Stormfire-Divide/dp/B0GSKBVJJY
 image: /images/books/the-girl-who-spoke-to-stone.webp
 imageAlt: Cover of The Girl Who Spoke to Stone
 crop: 45%

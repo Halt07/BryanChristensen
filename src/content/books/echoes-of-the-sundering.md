@@ -9,6 +9,7 @@ type: Book
 released: October 3, 2026
 formats: Hardcover and eBook
 upcoming: Paperback
+buy: https://www.amazon.com/Echoes-Sundering-Stormfire-Divide-Christensen/dp/B0H7QJMPH4/
 image: /images/books/echoes-of-the-sundering.webp
 imageAlt: Cover of Echoes of the Sundering
 crop: 59%
