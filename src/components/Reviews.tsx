@@ -18,13 +18,13 @@ function Stars({ rating }: { rating: number }) {
   return (
     <div className="stars" role="img" aria-label={`${rating} out of 5 stars`}>
       {[1, 2, 3, 4, 5].map((i) => {
-        const type = rating >= i ? 'full' : rating >= i - 0.5 ? 'half' : 'empty';
-        const last = i === Math.ceil(rating - 0.25);
+        const type = rating >= i ? 'full' : rating >= i - 0.25 ? 'three' : rating >= i - 0.5 ? 'half' : rating >= i - 0.75 ? 'quarter' : 'empty';
+        const last = i === Math.ceil(rating - 0.2);
         return (
           <div key={i} className={`star ${type}${last ? ' sparkle' : ''}`}>
             <svg viewBox="0 0 24 24">
               <path
-                fill={{ full: 'gold', half: 'url(#halfGradient)', empty: '#ccc' }[type]}
+                fill={{ full: 'gold', three: 'url(#threeQuarterGradient)', half: 'url(#halfGradient)', quarter: 'url(#quarterGradient)', empty: '#ccc' }[type]}
                 d="M12 .587l3.668 7.431 8.2 1.193-5.934 5.787 1.401 8.168L12 18.897l-7.335 3.869 1.401-8.168L.132 9.211l8.2-1.193z"
               />
             </svg>
@@ -82,6 +82,14 @@ export function Reviews() {
         <linearGradient id="halfGradient">
           <stop offset="50%" stopColor="gold" />
           <stop offset="50%" stopColor="#ccc" />
+        </linearGradient>
+        <linearGradient id="quarterGradient">
+          <stop offset="35%" stopColor="gold" />
+          <stop offset="35%" stopColor="#ccc" />
+        </linearGradient>
+        <linearGradient id="threeQuarterGradient">
+          <stop offset="65%" stopColor="gold" />
+          <stop offset="65%" stopColor="#ccc" />
         </linearGradient>
       </svg>
       <div
