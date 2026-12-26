@@ -15,7 +15,7 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
 
 - **Books** (`books/`): `order` sets the position (1 is first). `newRelease: yes` also shows it on New Releases.
   `series`, `formats`, `upcoming`, `languages`, `buy` and `audience` can be left out.
-  `audience` (such as `For adult readers`) shows under the title in lists. Without `image`, a "Cover coming soon" stand-in with
+  `audience` (such as `For teens and up`) shows under the title in lists. Without `image`, a "Cover coming soon" stand-in with
   the title is shown. Within a series, the highest `order` is treated as the first book.
 - **Characters** (`characters/`): `order` sets the position.
 - **Cropping** (books and characters): pictures are trimmed to fit. Add `crop: top`, `crop: bottom` or a height such as
