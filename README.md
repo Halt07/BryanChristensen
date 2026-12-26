@@ -39,9 +39,12 @@ everywhere. Add one of these lines to the book's file:
 
 - `titleFont: Air Americana` (Bold Italic, by Tiago Sá)
 - `titleFont: Cinzel Decorative`
+- `titleFont: Gourdie Cursive Deux` (by Mouser Fonts, from dafont.com)
 - `titleFont: Pirata One`
+- `titleFont: TeX Gyre Schola` (Bold, a free version of Century Schoolbook)
 
-All three are free under the SIL Open Font License. `src/titleFonts.ts` explains how to add more.
+All of them are free to use and share. Gourdie Cursive must be credited to Mouser Fonts and never modified; its license, and
+the ones for Air Americana and TeX Gyre Schola, are in `src/fonts`. `src/titleFonts.ts` explains how to add more.
 
 ## Publishing
 
