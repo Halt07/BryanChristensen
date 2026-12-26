@@ -1,11 +1,14 @@
 import { Link, useParams } from 'react-router';
 import { excerpt, formatDate, minutesToRead, Post, posts } from '../content';
 import { Prose } from '../components/Prose';
+import { today } from '../schedule';
 import { asset } from '../site';
 import { NotFound } from './Simple';
 
 const Byline = ({ post }: { post: Post }) => (
-  <p className="byline">{post.author} · {formatDate(post.date)} · {minutesToRead(post.body)} min read</p>
+  <p className="byline">{post.author} · {formatDate(post.date)} · {minutesToRead(post.body)} min read
+    {import.meta.env.DEV && post.date > today() && <strong> · Hidden until this date</strong>}
+  </p>
 );
 
 export const PostList = () => (

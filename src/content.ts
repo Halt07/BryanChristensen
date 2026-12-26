@@ -96,6 +96,7 @@ export const characters: Character[] = load(import.meta.glob<string>('./content/
   }))
   .sort((a, b) => a.order - b.order);
 
+// The build leaves out posts whose date hasn't come yet: see vite.config.ts
 export const posts: Post[] = load(import.meta.glob<string>('./content/posts/*.md', { query: '?raw', import: 'default', eager: true }))
   .map(({ entry, need }) => ({ ...entry, date: need('date'), author: need('author') }))
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title)); // newest first

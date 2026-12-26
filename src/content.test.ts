@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { WIDGETS } from './components/Prose';
 import { books, characters, excerpt, parse, posts, reviews, series, seriesFiles, splitWidgets } from './content';
 import { pageInfo, pages } from './pageInfo';
+import { isScheduled } from './schedule';
 import { MENU } from './site';
 import { TITLE_FONTS } from './titleFonts';
 
@@ -70,6 +71,11 @@ describe('helpers', () => {
     const text = 'Before\n\n{{audio src="/a.mp3" title="A Song"}}\n\nAfter';
     expect(splitWidgets(text)).toEqual(['Before\n\n', { name: 'audio', props: { src: '/a.mp3', title: 'A Song' } }, '\n\nAfter']);
     expect(excerpt(text)).toBe('Before After');
+  });
+  it('hide posts until their date', () => {
+    const post = '---\ntitle: Soon\ndate: 2027-03-01\n---\n\nText';
+    expect(isScheduled(post, '2027-02-28')).toBe(true);
+    expect(isScheduled(post, '2027-03-01')).toBe(false);
   });
   it('make plain previews', () => {
     expect(excerpt('## Heading\n\nSome *slanted* [link](/a) \\* text')).toBe('Some slanted link text');

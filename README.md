@@ -27,12 +27,23 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
   `crop: 20%` to choose the part that stays. Characters use the top unless you say otherwise; books use the center.
   Lists of books always show the whole cover; 6 x 9 covers (such as 1200 x 1800 pixels) line up best.
 - **Posts** (`posts/`): `date` is `YYYY-MM-DD`; the newest shows first, and the home page shows the latest three.
+  A post with a future `date` stays hidden until then. See "Scheduling a post" below.
 - **Reviews**: `reviews.json`. The carousel is `src/components/Reviews.tsx`, with its styling in `Reviews.css` beside it. Leave out `image` to show the reviewer's initial instead.
 - **Home, About and list introductions, and the featured quote**: `text.json`.
 - **Wider gaps between sentences**: type `&emsp;` where you'd press Tab, such as `Watching the guards.&emsp;Watching the bloom.`
 - **Email, social links and the menu**: `src/site.ts`.
 - **Colors and fonts**: the top of `src/styles.css`.
 - **Slide-in effect**: `--slide-time` and `--slide-distance` in `src/styles.css`. What slides is listed in `src/useSlideIn.ts`.
+
+## Scheduling a post
+
+Give the post a future `date` and push it as usual. The site is rebuilt just after midnight Utah time, and the post appears on
+its date. Until then, `yarn dev` shows it marked "Hidden until this date", and `yarn build` leaves it out.
+
+- **The repo is public**, so anyone looking at it on GitHub can read a scheduled post early.
+- **GitHub stops the nightly rebuild after 60 days without activity in the repo.** Pushing a change resets the count. If it
+  has stopped, turn it back on under Actions > Deploy to GitHub Pages. "Run workflow" there also rebuilds the site right away.
+- Only posts are scheduled. A new file in `books/` or `series/` shows as soon as it's pushed.
 
 ## Adding music to a page
 
