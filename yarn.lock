@@ -7,10 +7,20 @@
   resolved "https://registry.yarnpkg.com/@fontsource-variable/wix-madefor-text/-/wix-madefor-text-5.3.1.tgz#5ec1a96016886031e87b311b9a594b401614bc8a"
   integrity sha512-GgXMDw4uKW/W9idjCM0DsQSmC/B1EXlIwiF63LqGuRXz5I/3Y2/ZrwTPiRTNSUx3VjdfELDq6TVnCJ+BzrEAeA==
 
+"@fontsource/cinzel-decorative@^6.0.0":
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/@fontsource/cinzel-decorative/-/cinzel-decorative-6.0.0.tgz#64e3092d9b5f9145bb3ab1d2514a8878b78124a8"
+  integrity sha512-egddQaW0+D90BYh5sti4DsCSnBy1ZbZh0wUkJ6HcasmXBlaHrsMDGcWzVH2hSP8x5XAyDKq0BLaYhyGjNEdnNg==
+
 "@fontsource/fahkwang@^5.0.0":
   version "5.3.1"
   resolved "https://registry.yarnpkg.com/@fontsource/fahkwang/-/fahkwang-5.3.1.tgz#2c827214bb2cdf1b35eef7d0e6acb013d83f8578"
   integrity sha512-V6/RLWST0wGuqjJawhwYZS3C3Z5hrP8LDGR2TCfmOOkWUWL4rf22D4tJlC2onc+dP5ej0OZzv4CjFWkZMwfQTg==
+
+"@fontsource/pirata-one@^6.0.0":
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/@fontsource/pirata-one/-/pirata-one-6.0.0.tgz#12470b4fba93d13f01e2baff100098cdc2a6fe0b"
+  integrity sha512-Q0zXcaxY6USjjbieVzVB29FrPaD50xQPZFd+0mFh5PrWglNYgTvn9Fgyc6lO1Vcr/AB/NuE7GJn2wsuQF3Hiyw==
 
 "@jridgewell/resolve-uri@^3.1.0":
   version "3.1.3"

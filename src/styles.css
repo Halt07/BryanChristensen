@@ -1,6 +1,8 @@
 /* Great Victorian by Ryoichi Tsunekawa, Dharma Type. Its license is in src/fonts */
 @font-face { font-family: 'Great Victorian Swashed'; src: url('./fonts/GreatVictorian-Swashed.otf') format('opentype'); font-display: swap; }
 @font-face { font-family: 'Great Victorian Standard'; src: url('./fonts/GreatVictorian-Standard.otf') format('opentype'); font-display: swap; }
+/* Air Americana Bold Italic by Tiago Sá, for some book titles: see titleFonts.ts. Its license is in src/fonts */
+@font-face { font-family: 'Air Americana'; src: url('./fonts/AirAmericana-BoldItalic.ttf') format('truetype'); font-display: swap; }
 
 /* Colors and fonts for the whole site */
 :root {

@@ -12,7 +12,9 @@
   },
   "dependencies": {
     "@fontsource-variable/wix-madefor-text": "^5.0.0",
+    "@fontsource/cinzel-decorative": "^6.0.0",
     "@fontsource/fahkwang": "^5.0.0",
+    "@fontsource/pirata-one": "^6.0.0",
     "marked": "^15.0.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",

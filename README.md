@@ -34,6 +34,15 @@ Titles use Great Victorian Swashed, and two headings on the About page use Great
 Tsunekawa of Dharma Type. The license beside them in `src/fonts` allows use on websites, including commercial ones, but not
 selling, redistributing or modifying the font. That includes converting the files, so leave them as they are.
 
+A book's title can use a different font to match its cover, on its own page and on its "Cover coming soon" stand-in
+everywhere. Add one of these lines to the book's file:
+
+- `titleFont: Air Americana` (Bold Italic, by Tiago Sá)
+- `titleFont: Cinzel Decorative`
+- `titleFont: Pirata One`
+
+All three are free under the SIL Open Font License. `src/titleFonts.ts` explains how to add more.
+
 ## Publishing
 
 1. Push to `main` on GitHub. In the repository, set Settings > Pages > Source to **GitHub Actions**.

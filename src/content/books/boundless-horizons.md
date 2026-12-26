@@ -1,5 +1,6 @@
 ---
 title: Boundless Horizons
+titleFont: Air Americana
 order: 2
 series: The Stormfire Divide
 newRelease: yes

@@ -1,5 +1,6 @@
 ---
 title: Echoes of the Sundering
+titleFont: Air Americana
 order: 4
 series: The Stormfire Divide
 newRelease: yes

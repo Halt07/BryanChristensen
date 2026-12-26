@@ -1,5 +1,6 @@
 ---
 title: The Girl Who Spoke to Stone
+titleFont: Air Americana
 order: 8
 series: The Stormfire Divide
 type: Book

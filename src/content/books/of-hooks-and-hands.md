@@ -9,6 +9,7 @@ upcoming: Paperback and eBook
 buy: https://www.amazon.com/Hooks-Hands-Bryan-Christensen/dp/B0H5J4GQV1
 image: /images/books/of-hooks-and-hands.webp
 imageAlt: Cover of Of Hooks and Hands
+titleFont: Cinzel Decorative
 crop: 34%
 ---
 

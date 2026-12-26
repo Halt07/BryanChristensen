@@ -1,6 +1,7 @@
 import { ReactNode } from 'react';
 import { Link } from 'react-router';
 import { toHtml } from '../content';
+import { titleFontStyle } from '../titleFonts';
 import { Cover } from './Cover';
 
 interface Neighbor { to: string; title: string }
@@ -11,14 +12,16 @@ interface SplitPageProps {
   action?: ReactNode;
   /** Small print under the text. */
   note?: string;
+  /** Used for the title in place of the site's own title font. */
+  titleFont?: string;
   previous?: Neighbor; next?: Neighbor;
 }
 
 /** Text on the left and a tall picture on the right: the layout of every book and character page. */
-export function SplitPage({ title, image, imageAlt, crop, body, facts, action, note, previous, next }: SplitPageProps) {
+export function SplitPage({ title, image, imageAlt, crop, body, facts, action, note, titleFont, previous, next }: SplitPageProps) {
   return (
     <>
-      <article className="split">
+      <article className="split" style={titleFontStyle(titleFont)}>
         <div className="split-text">
           <h1 className="display gold">{title}</h1>
           <dl className="facts">

@@ -13,6 +13,8 @@ export interface Book extends Omit<Entry, 'image'> {
   /** Left out until there's a cover. */
   image?: string;
   order: number; type: string; released: string; formats?: string; upcoming?: string; languages?: string; buy?: string;
+  /** One of the fonts in titleFonts.ts, to match the title on the cover. */
+  titleFont?: string;
   /** Who the book is for, shown under its title in lists. */
   audience?: string;
   series?: string; newRelease: boolean;
@@ -52,7 +54,7 @@ function load(files: Record<string, string>, defaultCrop = 'center', needImage =
 export const books: Book[] = load(import.meta.glob<string>('./content/books/*.md', { query: '?raw', import: 'default', eager: true }), 'center', false)
   .map(({ entry, fields, need }) => ({
     ...entry, order: Number(need('order')), type: need('type'), released: need('released'), formats: fields.formats,
-    upcoming: fields.upcoming, languages: fields.languages, audience: fields.audience, buy: fields.buy, series: fields.series, newRelease: fields.newRelease === 'yes',
+    upcoming: fields.upcoming, languages: fields.languages, audience: fields.audience, titleFont: fields.titleFont, buy: fields.buy, series: fields.series, newRelease: fields.newRelease === 'yes',
   }))
   .sort((a, b) => a.order - b.order);
 

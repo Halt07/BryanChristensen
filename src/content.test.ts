@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { books, characters, excerpt, parse, posts, reviews } from './content';
 import { pageInfo, pages } from './pageInfo';
 import { MENU } from './site';
+import { TITLE_FONTS } from './titleFonts';
 
 const entries = [...books, ...characters, ...posts];
 const missing = (path: string) => !existsSync(`public${path}`);
@@ -22,6 +23,9 @@ describe('content', () => {
   });
   it('gives every book and character a number for its order', () => {
     expect([...books, ...characters].filter((e) => !Number.isFinite(e.order)).map((e) => e.slug)).toEqual([]);
+  });
+  it('only uses title fonts the site has', () => {
+    expect(books.flatMap((b) => b.titleFont ?? []).filter((font) => !TITLE_FONTS.includes(font))).toEqual([]);
   });
   it('writes post dates as YYYY-MM-DD', () => {
     expect(posts.filter((p) => !/^\d{4}-\d\d-\d\d$/.test(p.date)).map((p) => p.slug)).toEqual([]);

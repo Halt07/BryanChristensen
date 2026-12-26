@@ -1,5 +1,6 @@
 ---
 title: The Eye of Anubis
+titleFont: Pirata One
 order: 1
 newRelease: yes
 type: Book
