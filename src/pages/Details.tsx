@@ -1,6 +1,6 @@
-import { useParams } from 'react-router';
+import { Link, useParams } from 'react-router';
 import { SplitPage } from '../components/SplitPage';
-import { books, characters } from '../content';
+import { books, characters, seriesPath } from '../content';
 import { asset } from '../site';
 import { NotFound } from './Simple';
 
@@ -21,7 +21,7 @@ export function BookPage() {
       {...book}
       {...links}
       facts={[
-        ...(book.series ? [{ label: 'Series', value: book.series }] : []),
+        ...(book.series ? [{ label: 'Series', value: <Link to={seriesPath(book.series)}>{book.series}, Book {book.bookNumber}</Link> }] : []),
         { label: 'Project Type', value: book.type },
         { label: 'Release Date', value: book.released },
         ...(book.formats ? [{ label: 'Available Formats', value: book.formats }] : []),

@@ -3,6 +3,7 @@ title: The Castle in the Clouds
 titleFont: Air Americana
 order: 7
 series: The Stormfire Divide
+bookNumber: 3
 type: Book
 released: July 4, 2026
 formats: Hardcover
@@ -13,7 +14,7 @@ imageAlt: Cover of The Castle in the Clouds
 crop: 40%
 ---
 
-Released on July 4, 2026, this is the third installement in The Stormfire Divide series about mending a broken world.
+Released on July 4, 2026, this is the third installment in The Stormfire Divide series about mending a broken world.
 
 The stormfire is spreading—and the sky cities are no longer safe.
 

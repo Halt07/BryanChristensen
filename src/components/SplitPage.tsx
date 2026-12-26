@@ -1,8 +1,8 @@
 import { ReactNode } from 'react';
 import { Link } from 'react-router';
-import { toHtml } from '../content';
 import { titleFontStyle } from '../titleFonts';
 import { Cover } from './Cover';
+import { Prose } from './Prose';
 
 interface Neighbor { to: string; title: string }
 interface SplitPageProps {
@@ -30,7 +30,7 @@ export function SplitPage({ title, image, imageAlt, crop, body, facts, action, n
             ))}
           </dl>
           {action}
-          <div className="prose" dangerouslySetInnerHTML={{ __html: toHtml(body) }} />
+          <Prose body={body} />
           {note && <p className="trademark">{note}</p>}
         </div>
         <Cover image={image} alt={imageAlt} crop={crop} title={title} />

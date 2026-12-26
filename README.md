@@ -16,7 +16,12 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
 - **Books** (`books/`): `order` sets the position (1 is first). `newRelease: yes` also shows it on New Releases.
   `series`, `formats`, `upcoming`, `languages`, `buy` and `audience` can be left out.
   `audience` (such as `For teens and up`) shows under the title in lists. Without `image`, a "Cover coming soon" stand-in with
-  the title is shown. Within a series, the highest `order` is treated as the first book.
+  the title is shown.
+- **Series**: add `series: The Stormfire Divide` and `bookNumber: 3` to a book's file. The series page is made for you, with
+  its books in order, and is linked from the Series page. Spell the name the same way in every book. Books without a
+  `series` are listed under Standalone Books. A series page uses its first book's description and title font. To give it its own,
+  add a file named after the series to `src/content/series/`, such as `the-stormfire-divide.md`. It looks like a book's file:
+  `title` and `titleFont` at the top, then the description. Any of them can be left out.
 - **Characters** (`characters/`): `order` sets the position.
 - **Cropping** (books and characters): pictures are trimmed to fit. Add `crop: top`, `crop: bottom` or a height such as
   `crop: 20%` to choose the part that stays. Characters use the top unless you say otherwise; books use the center.
@@ -24,9 +29,23 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
 - **Posts** (`posts/`): `date` is `YYYY-MM-DD`; the newest shows first, and the home page shows the latest three.
 - **Reviews**: `reviews.json`. The carousel is `src/components/Reviews.tsx`, with its styling in `Reviews.css` beside it. Leave out `image` to show the reviewer's initial instead.
 - **Home, About and list introductions, and the featured quote**: `text.json`.
+- **Wider gaps between sentences**: type `&emsp;` where you'd press Tab, such as `Watching the guards.&emsp;Watching the bloom.`
 - **Email, social links and the menu**: `src/site.ts`.
 - **Colors and fonts**: the top of `src/styles.css`.
 - **Slide-in effect**: `--slide-time` and `--slide-distance` in `src/styles.css`. What slides is listed in `src/useSlideIn.ts`.
+
+## Adding music to a page
+
+Put the sound file in `public/audio`, then add this on a line of its own in any book, character or post:
+
+    {{audio src="/audio/song.mp3" title="My Song" icon="/images/site/anchor.png"}}
+
+`title` is read aloud by screen readers. `icon` replaces the play button's picture in Chrome and Edge, and can be left out.
+To make a large MP3 or WAV smaller first (`brew install ffmpeg` on Mac, `winget install Gyan.FFmpeg` on Windows):
+
+    ffmpeg -i song.mp3 -vn -c:a aac -b:a 128k -movflags +faststart song.m4a
+
+Other widgets can be added the same way: make a component, then list it in `src/components/Prose.tsx`.
 
 ## Adding a cover
 

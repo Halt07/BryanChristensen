@@ -13,6 +13,7 @@ export const MENU = [
   { label: 'Home', to: '/' },
   { label: 'New Releases', to: '/new-releases' },
   { label: 'Books', to: '/books' },
+  { label: 'Series', to: '/series' },
   { label: 'Characters', to: '/characters' },
   { label: 'All Posts', to: '/posts' },
   { label: 'About', to: '/about' },

@@ -1,6 +1,6 @@
 // Every page's address, title and description, for browser tabs, search engines and shared links.
 // The build makes one HTML file for each.
-import { books, characters, excerpt, posts } from './content';
+import { books, characters, excerpt, posts, series, standalone } from './content';
 import { SITE } from './site';
 
 export interface PageInfo { path: string; title: string; description: string; image?: string }
@@ -14,6 +14,9 @@ export const pages: PageInfo[] = [
   page('/new-releases', 'New Releases', `The newest books by ${SITE.name}.`),
   page('/collections', 'Collections', `Books and characters by ${SITE.name}.`),
   page('/books', 'Books', `All the books by ${SITE.name}.`),
+  page('/series', 'Series', `Every series by ${SITE.name}, in reading order.`),
+  ...series.map((s) => page(`/series/${s.slug}`, s.title, excerpt(s.body), s.books[0].image)),
+  ...(standalone.length ? [page('/series/standalone', 'Standalone Books', `Standalone books by ${SITE.name}.`)] : []),
   page('/characters', 'Characters', `Meet the characters in ${SITE.name}'s books.`),
   page('/posts', 'All Posts', `News and articles from ${SITE.name}.`),
   page('/about', 'About', `About the author ${SITE.name}.`),

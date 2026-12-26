@@ -69,3 +69,5 @@ For those who love fantasy with a twist, this book promises an epic adventure fi
   
 
 As we journey through the pages of this book, we invite you to immerse yourself in the spirit of the high seas with a sea shanty about the scallawag. These songs, born from the hearts of sailors, echo tales of adventure, camaraderie, and the relentless pursuit of the horizon. Below, you'll find a sneak peek of one such ballad that captures the essence of life aboard a ship, where every verse tells a story of the ocean's bounty and the bonds forged in the face of the tempest, and warning of the one called Hook. Join us in singing along as we honor the rich maritime heritage that inspires our narrative.
+
+{{audio src="/audio/the-ballad-of-hook.m4a" title="The Ballad of Hook" icon="/images/site/anchor.png"}}

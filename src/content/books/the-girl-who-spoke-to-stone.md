@@ -3,6 +3,7 @@ title: The Girl Who Spoke to Stone
 titleFont: Air Americana
 order: 8
 series: The Stormfire Divide
+bookNumber: 2
 type: Book
 released: April 3, 2026
 formats: Hardcover and eBook

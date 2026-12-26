@@ -3,6 +3,7 @@ title: Boundless Horizons
 titleFont: Air Americana
 order: 2
 series: The Stormfire Divide
+bookNumber: 5
 newRelease: yes
 type: Book
 released: Scheduled for January 1, 2027

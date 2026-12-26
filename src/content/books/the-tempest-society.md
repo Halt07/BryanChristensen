@@ -2,6 +2,7 @@
 title: The Con-Speare-acy: The Tempest Society
 order: 11
 series: The Con-Speare-acy
+bookNumber: 1
 type: Book
 released: June 18, 2025
 formats: Paperback, Hardcover, and eBook

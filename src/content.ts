@@ -17,7 +17,11 @@ export interface Book extends Omit<Entry, 'image'> {
   titleFont?: string;
   /** Who the book is for, shown under its title in lists. */
   audience?: string;
-  series?: string; newRelease: boolean;
+  /** Books with the same series name share a page. */
+  series?: string;
+  /** Which book in the series it is. */
+  bookNumber?: number;
+  newRelease: boolean;
 }
 export interface Character extends Entry { order: number; age: string; nationality: string }
 export interface Post extends Entry { date: string; author: string }
@@ -54,9 +58,37 @@ function load(files: Record<string, string>, defaultCrop = 'center', needImage =
 export const books: Book[] = load(import.meta.glob<string>('./content/books/*.md', { query: '?raw', import: 'default', eager: true }), 'center', false)
   .map(({ entry, fields, need }) => ({
     ...entry, order: Number(need('order')), type: need('type'), released: need('released'), formats: fields.formats,
-    upcoming: fields.upcoming, languages: fields.languages, audience: fields.audience, titleFont: fields.titleFont, buy: fields.buy, series: fields.series, newRelease: fields.newRelease === 'yes',
+    upcoming: fields.upcoming, languages: fields.languages, audience: fields.audience, titleFont: fields.titleFont, buy: fields.buy, series: fields.series,
+    bookNumber: fields.bookNumber ? Number(fields.bookNumber) : undefined, newRelease: fields.newRelease === 'yes',
   }))
   .sort((a, b) => a.order - b.order);
+
+const slugify = (name: string) => name.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export const seriesPath = (name: string) => `/series/${slugify(name)}`;
+
+/** Optional files for series: content/series/the-stormfire-divide.md is for The Stormfire Divide. */
+export const seriesFiles = Object.fromEntries(
+  Object.entries(import.meta.glob<string>('./content/series/*.md', { query: '?raw', import: 'default', eager: true }))
+    .map(([file, source]) => [
+      file.split('/').pop()!.replace('.md', ''),
+      // The settings can be left out
+      source.startsWith('---') ? parse(file, source) : { fields: {} as Record<string, string>, body: source.trim() },
+    ]),
+);
+
+/** Every series named in a book's file, with its books in order. Anything its file leaves out comes from its first book. */
+export const series = [...new Set(books.flatMap((b) => b.series ?? []))].map((name) => {
+  const inSeries = books.filter((b) => b.series === name).sort((a, b) => (a.bookNumber ?? Infinity) - (b.bookNumber ?? Infinity));
+  const slug = slugify(name);
+  const file = seriesFiles[slug] as typeof seriesFiles[string] | undefined;
+  return {
+    slug, name, books: inSeries,
+    title: file?.fields.title ?? name,
+    titleFont: file?.fields.titleFont ?? inSeries[0].titleFont,
+    body: file?.body || inSeries[0].body,
+  };
+});
+export const standalone = books.filter((b) => !b.series);
 
 export const characters: Character[] = load(import.meta.glob<string>('./content/characters/*.md', { query: '?raw', import: 'default', eager: true }), 'top') // keeps heads in the picture
   .map(({ entry, need }) => ({
@@ -77,9 +109,25 @@ const marked = new Marked({
 });
 export const toHtml = (markdown: string) => marked.parse(markdown, { async: false });
 
+export interface WidgetUse { name: string; props: Record<string, string> }
+const WIDGET_LINE = /^\{\{(\w+)(.*)\}\}[ \t]*$/gm;
+
+/** Splits text around its widget lines, such as {{audio src="/audio/song.mp3" title="My Song"}} */
+export function splitWidgets(markdown: string): (string | WidgetUse)[] {
+  const parts: (string | WidgetUse)[] = [];
+  let end = 0;
+  for (const match of markdown.matchAll(WIDGET_LINE)) {
+    parts.push(markdown.slice(end, match.index));
+    parts.push({ name: match[1], props: Object.fromEntries([...match[2].matchAll(/(\w+)="([^"]*)"/g)].map((m) => [m[1], m[2]])) });
+    end = match.index + match[0].length;
+  }
+  parts.push(markdown.slice(end));
+  return parts.filter((part) => typeof part !== 'string' || part.trim());
+}
+
 /** The text without Markdown marks, cut at a word, for previews and search results. */
 export function excerpt(markdown: string, length = 160): string {
-  const text = markdown
+  const text = markdown.replace(WIDGET_LINE, '').replace(/&emsp;/g, ' ')
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/^#+ .*$/gm, '').replace(/\\([^\w\s])/g, '$1').replace(/[*_]/g, '').replace(/\s+/g, ' ').trim();
   return text.length <= length ? text : `${text.slice(0, length).replace(/\s+\S*$/, '')}…`;

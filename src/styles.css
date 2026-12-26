@@ -93,6 +93,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .list-page { padding-block: 96px; text-align: center; }
 .list-page h1 { font-size: 58px; }
 .intro { max-width: 680px; margin: 24px auto 0; font-size: 20px; line-height: 1.4; }
+.series-text { max-width: 680px; margin: 32px auto 0; }
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 72px; }
 .card { text-decoration: none; font: 20px/1.4 var(--heading); }
 .card .cover { width: 100%; aspect-ratio: 1; object-fit: cover; margin-bottom: 14px; }
@@ -137,6 +138,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .prose img { width: 100%; margin: 24px 0; }
 .prose h2, .prose h3 { font-size: 28px; margin: 32px 0 20px; }
 .post .prose { font-size: 18px; }
+.audio-player { display: flex; justify-content: center; margin: 24px 0; }
+.audio-player audio { max-width: 100%; }
+.audio-player .with-icon::-webkit-media-controls-play-button {
+  border-radius: 50%; background: transparent var(--play-icon) no-repeat center; background-size: 32px 32px;
+}
 .recent-title { font: 18px var(--body); margin: 48px 0 24px; }
 
 .about-top { padding: 100px 24px 0; margin-top: 80px; text-align: center; }

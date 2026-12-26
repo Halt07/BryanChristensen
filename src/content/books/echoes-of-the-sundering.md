@@ -3,6 +3,7 @@ title: Echoes of the Sundering
 titleFont: Air Americana
 order: 4
 series: The Stormfire Divide
+bookNumber: 4
 newRelease: yes
 type: Book
 released: October 3, 2026

@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router';
-import { excerpt, formatDate, minutesToRead, Post, posts, toHtml } from '../content';
+import { excerpt, formatDate, minutesToRead, Post, posts } from '../content';
+import { Prose } from '../components/Prose';
 import { asset } from '../site';
 import { NotFound } from './Simple';
 
@@ -33,7 +34,7 @@ export function PostPage() {
       <article className="post">
         <Byline post={post} />
         <h1 className="display">{post.title}</h1>
-        <div className="prose" dangerouslySetInnerHTML={{ __html: toHtml(post.body) }} />
+        <Prose body={post.body} />
       </article>
       <h2 className="recent-title">Recent Posts</h2>
       <PostCards posts={posts.filter((p) => p !== post).slice(0, 3)} />
