@@ -8,6 +8,7 @@ audience: For adult readers
 released: September 26, 2026
 image: /images/books/blooming-death.webp
 imageAlt: Cover of Blooming Death
+crop: 30%
 ---
 
 Released on September 26, 2026.
