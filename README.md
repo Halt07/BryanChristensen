@@ -28,6 +28,24 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
 - **Colors and fonts**: the top of `src/styles.css`.
 - **Slide-in effect**: `--slide-time` and `--slide-distance` in `src/styles.css`. What slides is listed in `src/useSlideIn.ts`.
 
+## Adding a cover
+
+Covers are often several MB, and every version you commit stays in the repo's history. Convert a cover to WebP *before* adding
+it here, and keep the original somewhere else:
+
+    cwebp -q 82 -resize 1200 0 cover.png -o cover.webp
+
+`-q` is the quality (0 to 100). `-resize 1200 0` makes it 1200 pixels wide and works out the height. It takes PNG and JPG files.
+The command is the same on Mac, Windows (PowerShell) and Linux. To install it:
+
+- **Mac**: `brew install webp`
+- **Windows**: `winget install Google.Libwebp`, then open a new PowerShell window
+
+Put the WebP in `public/images/books`, and add these to the book's file:
+
+    image: /images/books/cover.webp
+    imageAlt: Cover of The Book's Title
+
 ## Title font
 
 Titles use Great Victorian Swashed, and two headings on the About page use Great Victorian Standard. Both are by Ryoichi
