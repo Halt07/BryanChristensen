@@ -9,7 +9,7 @@ const bookCard = (b: Book): Card => ({ to: `/books/${b.slug}`, title: b.title, i
 
 export const NewReleases = () => (
   <CardGrid
-    title="New Releases"
+    title="New and Upcoming Releases"
     intro={text.newReleases}
     cards={books.filter((b) => b.newRelease).map(bookCard)}
     covers
