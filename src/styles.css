@@ -152,6 +152,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .about-photos img:last-child { position: absolute; right: 0; bottom: -78px; width: 33.5%; aspect-ratio: 282 / 385; object-fit: cover; }
 .about-text { display: grid; grid-template-columns: 300px 1fr; gap: 40px; padding-block: 160px 90px; }
 .about-text p { margin: 0; max-width: 610px; line-height: 1.8; }
+.about-text p + p { margin-top: 20px; }
 .follow { display: flex; align-items: center; gap: 80px; padding: 80px clamp(24px, 4.6875vw, 60px); margin-bottom: 40px; }
 .follow a { display: flex; align-items: center; gap: 10px; margin: 8px 0; font-size: 22px; }
 .badge { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #000; color: #fff; font: bold 24px/1 var(--body); }

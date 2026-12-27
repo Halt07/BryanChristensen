@@ -1,4 +1,5 @@
-import text from '../content/text.json';
+import { Prose } from '../components/Prose';
+import about from '../content/about.md?raw';
 import { asset, SITE } from '../site';
 
 export const About = () => (
@@ -12,7 +13,7 @@ export const About = () => (
     </section>
     <section className="wrap about-text">
       <h2 className="display plain gold">About Bryan</h2>
-      <p>{text.about}</p>
+      <Prose body={about} />
     </section>
     <section className="panel follow">
       <h2 className="display plain gold">Follow Bryan</h2>

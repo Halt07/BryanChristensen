@@ -14,7 +14,7 @@ imageAlt: Cover of The Girl Who Spoke to Stone
 crop: 45%
 ---
 
-Released on April 3, 2026, this is the second installement in The Stormfire Divide series about mending a broken world.
+Released on April 3, 2026, this is the second installment in The Stormfire Divide series about mending a broken world.
 
 Fen Syrir only wanted to fix his wings and return home to the cloud city of Cirruss.
 

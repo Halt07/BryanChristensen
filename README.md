@@ -29,7 +29,8 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
 - **Posts** (`posts/`): `date` is `YYYY-MM-DD`; the newest shows first, and the home page shows the latest three.
   A post with a future `date` stays hidden until then. See "Scheduling a post" below.
 - **Reviews**: `reviews.json`. The carousel is `src/components/Reviews.tsx`, with its styling in `Reviews.css` beside it. Leave out `image` to show the reviewer's initial instead.
-- **Home, About and list introductions, and the featured quote**: `text.json`.
+- **About the Author**: `about.md`, plain Markdown with no settings at the top.
+- **Home and list introductions, and the featured quote**: `text.json`.
 - **Wider gaps between sentences**: type `&emsp;` where you'd press Tab, such as `Watching the guards.&emsp;Watching the bloom.`
 - **Email, social links and the menu**: `src/site.ts`.
 - **Colors and fonts**: the top of `src/styles.css`.
