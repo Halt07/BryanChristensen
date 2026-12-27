@@ -7,6 +7,8 @@
 /* Gourdie has blanks for apostrophes and most symbols, so it's only used for letters, spaces, commas and periods */
 @font-face { font-family: 'Gourdie Cursive Deux'; src: url('./fonts/GCursiv2.ttf') format('truetype'); font-display: swap; unicode-range: U+20, U+2C, U+2E, U+41-5A, U+61-7A; }
 @font-face { font-family: 'TeX Gyre Schola'; src: url('./fonts/texgyreschola-bold.otf') format('opentype'); font-display: swap; }
+/* Blooming Death, made from the title on that book's cover, with Cinzel for the other letters */
+@font-face { font-family: 'Blooming Death'; src: url('./fonts/BloomingDeath.woff2') format('woff2'); font-display: swap; }
 
 /* Colors and fonts for the whole site */
 :root {

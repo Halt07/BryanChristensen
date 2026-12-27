@@ -1,6 +1,6 @@
 ---
 title: Blooming Death
-titleFont: TeX Gyre Schola
+titleFont: Blooming Death
 order: 5
 newRelease: yes
 type: Young Adult Novel
