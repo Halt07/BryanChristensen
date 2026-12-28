@@ -1,6 +1,6 @@
 ---
 title: Echo’s Song
-titleFont: Gourdie Cursive Deux
+titleFont: Prehistoric Pets
 order: 3
 series: Prehistoric Pets
 bookNumber: 1
