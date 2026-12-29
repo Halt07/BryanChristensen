@@ -157,6 +157,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .about-text { display: grid; grid-template-columns: 300px 1fr; gap: 40px; padding-block: 160px 90px; }
 .about-text p { margin: 0; max-width: 610px; line-height: 1.8; }
 .about-text p + p { margin-top: 20px; }
+.about-text.school { padding-block: 0 90px; }
+.school .button { margin-top: 24px; }
 .follow { display: flex; align-items: center; gap: 80px; padding: 80px clamp(24px, 4.6875vw, 60px); margin-bottom: 40px; }
 .follow a { display: flex; align-items: center; gap: 10px; margin: 8px 0; font-size: 22px; }
 .badge { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #000; color: #fff; font: bold 24px/1 var(--body); }
@@ -199,6 +201,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .post { padding: 28px 20px; }
   .about-top { padding-top: 56px; margin-top: 24px; }
   .about-text { gap: 20px; padding-block: 120px 56px; }
+  .about-text.school { padding-block: 0 56px; }
   .follow { flex-direction: column; align-items: flex-start; gap: 24px; padding: 40px 24px; }
   .footer { flex-direction: column; padding-inline: 0; }
   .footer-end { gap: 12px; }

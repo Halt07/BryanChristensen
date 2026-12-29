@@ -1,5 +1,6 @@
 import { Prose } from '../components/Prose';
 import about from '../content/about.md?raw';
+import text from '../content/text.json';
 import { asset, SITE } from '../site';
 
 export const About = () => (
@@ -14,6 +15,13 @@ export const About = () => (
     <section className="wrap about-text">
       <h2 className="display plain gold">About Bryan</h2>
       <Prose body={about} />
+    </section>
+    <section className="wrap about-text school">
+      <h2 className="display plain gold">School Visits</h2>
+      <div>
+        <p>{text.schoolVisits}</p>
+        <a className="button" href={`mailto:${SITE.email}?subject=School%20visit`}>Ask about a visit</a>
+      </div>
     </section>
     <section className="panel follow">
       <h2 className="display plain gold">Follow Bryan</h2>
