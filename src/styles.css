@@ -101,8 +101,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 72px; }
 .card { text-decoration: none; font: 20px/1.4 var(--heading); }
 .card .cover { width: 100%; aspect-ratio: 1; object-fit: cover; margin-bottom: 14px; }
-/* Whole covers, whatever their shape. Each row is as tall as its tallest cover, with the bottoms and titles lined up */
-.cards.covers { row-gap: 0; }
+/* Whole covers, whatever their shape. Each row is as tall as its tallest cover, with the bottoms and titles lined up.
+   Without min-content, Firefox makes the rows far too tall */
+.cards.covers { row-gap: 0; grid-auto-rows: min-content; }
 .covers .card { display: grid; grid-row: span 2; grid-template-rows: subgrid; margin-bottom: 40px; }
 /* 2 / 3 holds the space until a cover loads and its own shape takes over */
 .covers .card .cover { aspect-ratio: auto 2 / 3; height: auto; align-self: end; }
